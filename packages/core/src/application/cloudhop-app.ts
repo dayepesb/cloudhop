@@ -74,11 +74,7 @@ export interface DoctorEntry {
 
 /** What the next command will need before it can run. */
 export type SessionNext =
-  | 'ready'
-  | 'silent-renewal'
-  | 'browser-sign-in'
-  | 'start-emulator'
-  | 'unknown';
+  'ready' | 'silent-renewal' | 'browser-sign-in' | 'start-emulator' | 'unknown';
 
 const NEXT_BY_STATE: Record<SessionState, SessionNext> = {
   valid: 'ready',
